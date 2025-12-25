@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Anagram Check</title>
+</head>
+
+<body>
+
+    <script>
+        function isAnagram(str1, str2) {
+            // case-insensitive banane ke liye
+            str1 = str1.toLowerCase();
+            str2 = str2.toLowerCase();
+
+            // length check
+            if (str1.length !== str2.length) return false;
+
+            // sorting & comparison
+            let s1 = str1.split('').sort().join('');
+            let s2 = str2.split('').sort().join('');
+
+            return s1 === s2;
+        }
+
+        let str1 = prompt('Enter first string');
+        let str2 = prompt('Enter second string');
+
+        console.log(isAnagram(str1, str2));
+
+     
+
+    </script>
+
+</body>
+
+</html>

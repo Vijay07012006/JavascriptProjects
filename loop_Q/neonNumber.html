@@ -1,0 +1,41 @@
+<!-- Neon Number wo number hota hai jiska square (n²) ke digits ka sum, original number ke barabar hota hai. -->
+<!-- 9 ek Neon Number hai
+
+9² = 81
+
+Digits ka sum = 8 + 1 = 9
+
+👉 Sum = Original number ✅
+
+Isliye 9 = Neon Number -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Neon Number</title>
+</head>
+
+<body>
+    <script>
+        let num = parseInt(prompt("Enter a number"));
+        let square = num * num;
+        let sum = 0;
+        let temp = square;
+
+        while (temp > 0) {
+            let digit = temp % 10;
+            sum += digit;
+            temp = Math.floor(temp / 10);
+        }
+
+        if (sum === num) {
+            console.log(num + " is a Neon Number");
+        } else {
+            console.log(num + " is NOT a Neon Number");
+        }
+    </script>
+</body>
+
+</html>

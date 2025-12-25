@@ -1,0 +1,36 @@
+<!-- Agar kisi number ke har digit ke factorial ka sum = original number, to use Strong Number kehte hain. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <script>
+        let num = parseInt(window.prompt('Enter no'));
+        let temp = num;
+        let sum = 0;
+        while (temp > 0) {
+            let digit = temp % 10;
+            let fact = 1;
+            for (let i = 1; i <= digit; i++) {
+                fact *= i;
+            }
+            sum += fact;
+            temp = Math.floor(temp / 10);
+        }
+        if (sum === num) {
+            console.log('strong nummber');
+        }
+        else {
+            console.log('not a strong number');
+        }
+
+    </script>
+</body>
+
+</html>

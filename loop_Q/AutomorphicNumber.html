@@ -1,0 +1,41 @@
+<!-- Automorphic number wo number hota hai jiska square (n²) usi number ke digits par end hota ho.
+
+👉 Simple words me:
+
+Number ka square → last digits = original number -->
+<!-- | Number (n) | n²   | Result            |
+| ---------- | ---- | ----------------- |
+| 5          | 25   | ✅ Automorphic     |
+| 6          | 36   | ✅ Automorphic     |
+| 25         | 625  | ✅ Automorphic     |
+| 76         | 5776 | ✅ Automorphic     |
+| 7          | 49   | ❌ Not Automorphic |
+ -->
+
+<!-- Logic (Step-by-step)
+
+Number lo → num
+
+Uska square nikalo → sq = num * num
+
+Check karo ki sq ke last digits = num
+
+Agar match → Automorphic -->
+
+<!DOCTYPE html>
+<html>
+
+<body>
+    <script>
+        let num = parseInt(prompt("Enter a number"));
+        let sq = num * num;
+
+        if (sq.toString().endsWith(num.toString())) {
+            console.log(num + " is an Automorphic Number");
+        } else {
+            console.log(num + " is NOT an Automorphic Number");
+        }
+    </script>
+</body>
+
+</html>

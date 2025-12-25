@@ -1,0 +1,36 @@
+<!-- Harshad number wo number hota hai jo apne digits ke sum se completely divisible ho. -->
+ <!-- Number ÷ (sum of its digits) = integer (no remainder) -->
+  <!-- 🧠 Logic (Interview Ready)
+
+Number lo
+
+Uske digits ka sum nikalo
+
+Original number ko digit-sum se divide karo
+
+Agar remainder 0 aaye → Harshad number -->
+
+  <!DOCTYPE html>
+<html>
+<head>
+  <title>Harshad Number</title>
+</head>
+<body>
+<script>
+  let num = parseInt(prompt("Enter a number"));
+  let temp = num;
+  let sum = 0;
+
+  while (temp > 0) {
+    sum += temp % 10;
+    temp = Math.floor(temp / 10);
+  }
+
+  if (num % sum === 0) {
+    console.log(num + " is a Harshad Number");
+  } else {
+    console.log(num + " is NOT a Harshad Number");
+  }
+</script>
+</body>
+</html>

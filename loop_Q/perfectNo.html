@@ -1,0 +1,29 @@
+<!-- Perfect Number wo number hota hai jiska sum (addition) uske proper divisors ka, usi number ke barabar hota hai. -->
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfect Number</title>
+</head>
+<body>
+
+<script>
+    let num = parseInt(prompt("Enter a number"));
+    let sum = 0;
+
+    for (let i = 1; i < num; i++) {
+        if (num % i === 0) {
+            sum += i;
+        }
+    }
+
+    if (sum === num && num !== 0) {
+        console.log(num + " is a Perfect Number");
+    } else {
+        console.log(num + " is NOT a Perfect Number");
+    }
+</script>
+
+</body>
+</html>
