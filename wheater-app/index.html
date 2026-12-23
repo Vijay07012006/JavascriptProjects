@@ -3,23 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wheater app</title>
+    <title>Weather app</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
     <div id="box">
-        <input type="text" id="city" placeholder="Enter city name">
-        <button onclick="ch()">Search</button>
+        <form id="weather-form">
+            <input type="text" id="city" aria-label="City name" placeholder="Enter city name" maxlength="100" required>
+            <button type="submit">Search</button>
+        </form>
+        <p id="status" role="status" aria-live="polite" style="color: #333;"></p>
         <div class="data-filed">
             <h1 id="cn"></h1>
             <h2 id="temp"></h2>
             <h3 id="windspeed"></h3>
             <h4 id="humidity"></h4>
             
-            <img src="./images/clear.png " id="img-data" alt="">
+            <img id="img-data" alt="" hidden>
 
         </div>
+        <p style="color: #333;">Weather data: <a href="https://open-meteo.com/">Open-Meteo</a> (non-commercial practice app)</p>
     </div>
 
     <script src="js/scripit.js"></script>

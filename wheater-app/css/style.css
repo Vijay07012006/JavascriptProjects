@@ -4,8 +4,10 @@ body {
 }
 
 #box {
-    height: 500px;
-    width: 500px;
+    min-height: 500px;
+    width: min(500px, calc(100% - 32px));
+    padding: 0 12px 20px;
+    box-sizing: border-box;
     border: 2px solid rgb(219, 79, 79);
     background-color: rgb(227, 232, 234);
     box-shadow: 0px 0px 10px 10px rgb(243, 241, 241);
@@ -16,7 +18,7 @@ body {
 
 #box input {
     height: 45px;
-    width: 280px;
+    width: min(280px, 90%);
     margin-top: 50px;
     border-radius: 30px;
     background-color: #fff;
