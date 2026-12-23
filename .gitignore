@@ -1,0 +1,9 @@
+# Local credentials; commit only sanitized examples
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
